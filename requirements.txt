@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+sentence-transformers
+numpy
+pydantic
+pytest
+httpx

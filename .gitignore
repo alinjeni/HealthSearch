@@ -1,0 +1,40 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Unit test databases and logs
+test.db
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Pytest cache
+.pytest_cache/
+
+# Byte-compiled / optimized files
+*.pyc
+*.pyo
+*.pyd
+
+# Local environment files
+.env
+*.env
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
